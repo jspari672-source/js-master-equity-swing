@@ -1,0 +1,29 @@
+name: JS Master Equity & Swing Algo
+
+on:
+  schedule:
+    - cron: '*/15 3-10 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-equity-swing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install Libraries
+        run: pip install pandas yfinance requests
+      - name: Run Master Equity & Swing Bot
+        run: python equity_algo.py
+      - name: Save State
+        run: |
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          git diff --staged --quiet || git commit -m "Update equity swing state"
+          git push
