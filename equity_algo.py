@@ -8,9 +8,9 @@ import requests
 
 # ================= CONFIGURATION =================
 CFG = {
-    "telegram_token": "YAHAN_APNA_NAYA_BOT_TOKEN_PASTE_KAREIN",
+    "telegram_token": "9052640999:AAHB6cRVO4KrgUplHhZi3vB0a70A-m9JGWE",
     "telegram_chat_id": "8614440597",
-    "state_file": "equity_state.json",
+    "state_file": "equity_state_v2.json",
     "min_vol_ratio": 1.5,     # Kam se kam 1.5x Volume spike zaroori
     "swing_sl_pct": 0.04,     # 4% Swing Stop-Loss
     "swing_t1_pct": 0.08,     # 8% Swing Target 1 (1:2 RR)
