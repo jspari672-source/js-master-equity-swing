@@ -2,6 +2,17 @@
   "init": true,
   "morning_sent_date": "",
   "eod_sent_date": "",
-  "alerted_today": {},
-  "active_swings": {}
+  "alerted_today": {
+    "SIEMENS": "2026-12-17"
+  },
+  "active_swings": {
+    "SIEMENS": {
+      "entry": 3812.3,
+      "sl": 3659.8,
+      "t1": 4117.3,
+      "t2": 4269.8,
+      "date": "2026-12-17",
+      "t1_hit": false
+    }
+  }
 }
