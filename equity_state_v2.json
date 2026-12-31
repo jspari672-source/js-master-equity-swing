@@ -1,7 +1,7 @@
 {
   "init": true,
   "morning_sent_date": "",
-  "eod_sent_date": "2026-12-30",
+  "eod_sent_date": "2026-12-31",
   "alerted_today": {
     "SIEMENS": "2026-12-17"
   },
